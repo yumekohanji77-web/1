@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Music Player | Audio Player 🎵</title>
+    <link rel='stylesheet' href='https://use.fontawesome.com/releases/v5.3.1/css/all.css'><link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div id="player-bg-artwork"></div>
+<div id="player-bg-layer"></div>
+<div id="player-container">
+  <div id="player">
+    <div id="player-track">
+      <div id="album-name"></div>
+      <div id="track-name"></div>
+      <div id="track-time">
+        <div id="current-time"></div>
+        <div id="track-length"></div>
+      </div>
+      <div id="seek-bar-container">
+        <div id="seek-time"></div>
+        <div id="s-hover"></div>
+        <div id="seek-bar"></div>
+      </div>
+    </div>
+    <div id="player-content">
+      <div id="album-art">
+        <img src="https://cdn.discordapp.com/attachments/1411913661534048277/1523839425044287569/1121677850925615651-removebg-preview.png?ex=6a4d918e&is=6a4c400e&hm=f949c1136f90f068ebe48f949df2e82a86792b131908c1e12f844a17c2b531db&" class="active" id="_1" />
+        <img src="https://cdn.discordapp.com/attachments/1411913661534048277/1523839620641591476/illit_Super_real_me_album__real_me__ver__CD_scan-removebg-preview.png?ex=6a4d91bd&is=6a4c403d&hm=155fadc51cf9e4fba937694a0490110db73082631a153b6b0870fdbe4e266d48&" id="_2" />
+        <img src="https://cdn.discordapp.com/attachments/1411913661534048277/1523839764640305252/Lily_Chou-Chou__2000_cd-removebg-preview.png?ex=6a4d91df&is=6a4c405f&hm=e06e66a3194b074b91caa982e7f56bc3fd68ce6c38fb240977d2e04f13190f9f&" id="_3" />
+        <img src="https://cdn.discordapp.com/attachments/1411913661534048277/1523840590389706802/download__5_-removebg-preview.png?ex=6a4d92a4&is=6a4c4124&hm=be3d59ba3b9d6596d38b4628d550d994a6b20c1c801c2ced3db528f161d3fc4c&" id="_4" />
+        <img src="https://cdn.discordapp.com/attachments/1411913661534048277/1523840694618165288/download__6_-removebg-preview.png?ex=6a4d92bd&is=6a4c413d&hm=f0ed2ffc743b3cf65c7062375d37aa23eb17a24e2cb51613f7ce3535c33699aa&" id="_5" />
+        <div id="buffer-box">Buffering ...</div>
+      </div>
+      <div id="player-controls">
+        <div class="control">
+          <div class="button" id="play-previous">
+            <i class="fas fa-backward"></i>
+          </div>
+        </div>
+        <div class="control">
+          <div class="button" id="play-pause-button">
+            <i class="fas fa-play"></i>
+          </div>
+        </div>
+        <div class="control">
+          <div class="button" id="play-next">
+            <i class="fas fa-forward"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script><script  src="./script.js"></script>
+
+  </body>
+  
+</html>
